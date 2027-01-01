@@ -2,6 +2,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nuvia Style | دليل المتاجر</title>
 <meta name="description" content="دليل متاجر الأزياء والعناية والإكسسوارات والرياضة في مصر والسعودية">
+<meta property="og:title" content="عروض ودليل متاجر Nuvia Style">
+<meta property="og:description" content="متاجر وعروض مختارة في السعودية ومصر">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#24082f;--panel:#35104a;--gold:#e2bd68;--text:#f8f0fa;--muted:#c8b2d0;--rose:#b23a6b}
@@ -13,13 +15,18 @@ button,input,select{font:inherit;color:var(--text);background:var(--panel);borde
 nav button{border-radius:40px 40px 8px 8px;padding-top:16px}
 button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
 input{flex:1;min-width:200px}
-.store{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:1px solid #6b3f7a;padding:16px 0}
-.store h2{margin:0;font-size:1.1rem}.info{flex:1;min-width:220px}.info small{color:var(--muted);display:block}
+#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.store{display:flex;gap:12px;align-items:flex-start;background:var(--panel);color:var(--text);text-decoration:none;border:1px solid #6b3f7a;border-top:4px solid var(--gold);border-radius:28px 28px 10px 10px;padding:20px 16px;box-shadow:0 8px 20px #0006;transition:transform .15s,border-color .15s}
+.store:hover{transform:translateY(-4px);border-color:var(--gold)}
+.store h2{margin:0;font-size:1.15rem}.info{flex:1;min-width:0}.info small{color:var(--muted);display:block}
 .badge{display:inline-block;background:var(--rose);padding:2px 10px;border-radius:4px;font-size:.85rem}
-.go{color:var(--bg);background:var(--gold);padding:8px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+.country{grid-column:1/-1}
+@media(prefers-reduced-motion:reduce){.store{transition:none}}
 :focus-visible{outline:3px solid #fff;outline-offset:2px}
 .ad{display:none}.country{color:var(--gold);border-bottom:2px solid var(--gold);margin:32px 0 0}.logo{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:8px}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
-</style></head><body><div class="wrap">
+</style><script async src="https://www.googletagmanager.com/gtag/js?id=G-4ERS0RYNF7"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4ERS0RYNF7");</script>
+</head><body><div class="wrap">
 <header><b>NUVIA STYLE</b>كل ما يليق بكِ وبكَ</header>
 <nav id="cats"></nav>
 <div class="filters"><input id="q" type="search" placeholder="ابحث باسم المتجر" aria-label="بحث">
@@ -27,7 +34,7 @@ input{flex:1;min-width:200px}
 <button id="only" aria-pressed="false">العروض فقط</button></div>
 <div class="ad">مساحة إعلانية</div>
 <main id="list">جارٍ التحميل…</main>
-<footer>حالة العرض تُرصد آلياً وقد لا تكون دقيقة. تأكد من العرض في المتجر قبل الشراء.</footer></div>
+<footer>حالة العرض تُرصد آلياً وقد لا تكون دقيقة. تأكد من العرض في المتجر قبل الشراء.<br>يستخدم الموقع Google Analytics لقياس الزيارات والنقرات.</footer></div>
 <script>
 const $=id=>document.getElementById(id);let stores=[],status={},cat="";
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
@@ -45,11 +52,11 @@ function render(){
  const order=["السعودية","مصر"],rank=x=>{const i=order.indexOf(x.country);return i<0?order.length:i};
  rows.sort((a,b)=>rank(a)-rank(b));let last;
  $("list").replaceChildren(...rows.flatMap(s=>{
-  const o=offer(s),d=el("article","store"),i=el("div","info"),a=el("a","go","زيارة المتجر");
+  const o=offer(s),d=el("a","store"),i=el("div","info");
   i.append(el("h2","",s.name),el("small","",s.category+" | "+s.country),el("span",o.on?"badge":"",o.text));
   if(o.date)i.append(el("small","","آخر فحص: "+o.date));
-  if(/^https:\/\//.test(s.url))a.href=s.url;a.target="_blank";a.rel="noopener";if(/^https:\/\//.test(s.logo||"")){const m=el("img","logo");m.src=s.logo;m.alt="";m.loading="lazy";m.onerror=()=>m.remove();d.append(m)}
-  d.append(i,a);if(s.country===last)return[d];last=s.country;return[el("h2","country",s.country),d]}));
+  if(/^https:\/\//.test(s.url))d.href=s.url;d.target="_blank";d.rel="noopener";d.onclick=d.onauxclick=()=>gtag("event","store_click",{store_name:s.name,store_category:s.category,store_country:s.country});if(/^https:\/\//.test(s.logo||"")){const m=el("img","logo");m.src=s.logo;m.alt="";m.loading="lazy";m.onerror=()=>m.remove();d.append(m)}
+  d.append(i);if(s.country===last)return[d];last=s.country;return[el("h2","country",s.country),d]}));
  if(!rows.length)$("list").textContent="لا توجد متاجر مطابقة. غيّر القسم أو الفلتر.";
 }
 function cats(){
@@ -59,7 +66,7 @@ function cats(){
 }
 const get=f=>fetch(f,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
 Promise.all([get("stores.json"),get("status.json").catch(()=>({}))]).then(([a,b])=>{
- stores=a;status=b;cat=decodeURIComponent(location.hash.slice(1));cats();render();
+ stores=a;status=b;cat=decodeURIComponent(location.hash.slice(1));if(cat==="offers"){cat="";$("only").setAttribute("aria-pressed","true")}cats();render();
 }).catch(()=>$("list").textContent="تعذر تحميل المتاجر. افتح الموقع عبر الاستضافة، وتأكد من صحة stores.json.");
 $("q").oninput=$("country").onchange=render;
 $("only").onclick=e=>{e.target.setAttribute("aria-pressed",e.target.getAttribute("aria-pressed")!=="true");render()};
