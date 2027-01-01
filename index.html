@@ -34,6 +34,7 @@ const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.t
 const today=new Date().toLocaleDateString("en-CA");
 function offer(s){
  if(s.manual_offer&&(!s.offer_expiry||s.offer_expiry>=today))return{text:s.manual_offer,on:true};
+ if(/(facebook|instagram)\.com/.test(s.url))return{text:"تابع العروض على صفحة المتجر"};
  const r=status[s.url];if(!r)return{text:"لم يُفحص بعد"};
  if(r.state==="offer")return{text:"عرض محتمل: "+r.match,on:true,date:r.date};
  return{text:r.state==="none"?"لم يُرصد عرض":"تعذر الفحص الآلي",date:r.date};
