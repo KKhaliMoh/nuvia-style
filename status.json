@@ -1,1 +1,22 @@
-{}
+{
+  "https://example.com/store1": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://example.com/store2": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://example.com/store3": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://example.com/store4": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://example.com/store5": {
+    "state": "failed",
+    "date": "2027-01-01"
+  }
+}
