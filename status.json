@@ -1,22 +1,474 @@
 {
-  "https://example.com/store1": {
+  "https://www.instagram.com/accessorizemiddleeast": {
     "state": "failed",
     "date": "2027-01-01"
   },
-  "https://example.com/store2": {
+  "https://mape.store": {
+    "state": "offer",
+    "match": "50% Off",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/AzzaFahmy": {
     "state": "failed",
     "date": "2027-01-01"
   },
-  "https://example.com/store3": {
+  "https://www.facebook.com/lazurde": {
     "state": "failed",
     "date": "2027-01-01"
   },
-  "https://example.com/store4": {
+  "https://www.facebook.com/silhouett.egypt": {
     "state": "failed",
     "date": "2027-01-01"
   },
-  "https://example.com/store5": {
+  "https://www.facebook.com/DamasJewellery": {
     "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/Jolyoptics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/mounirnassif.optics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/Mansieyewear": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/SafeirOpt": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/baraka.optics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/eyefashionopticeg": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/anwar.khaled.315865": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.fitaihi.com.sa": {
+    "state": "none",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/MAGRABiOptical": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/eyewaME": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/osan.optics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/vugen_1": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/saggaf_optics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/optix_shop": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/barakatopticalsa": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/tallah.beauty": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/koreanbloom.eg": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/dorada.eg": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/havenlycosmetics": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/lo.labeauty": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/feel22egypt": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/mazayastores": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/koreanbeautysonlineshop": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/elezabypharmacy": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/seif_pharmacies": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/MisrPharmaciesOfficial": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/eltarshoubi": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/sephoramiddleeast": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/niceonesa": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/facesbeautymiddleeast": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/mikyajy": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/bathandbodyworksarabia": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/nahdihope": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/whites_me": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/aldawaacare": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/united.pharmacy": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/parisgallerymiddleeast": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://sidalih.com": {
+    "state": "offer",
+    "match": "Sale",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/tljperfumes": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/assafperfumes": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/arabianoud": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/almajed4oud": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/levoilestores": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/abayanoir.eg": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/dmaison.abaya": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/profile.php?id=100054599612567": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/dima.house.of.fashion": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/profile.php?id=61567824688665": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/lcwaikikiegypt": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/ravinjeans": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/dalydress_official": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/profile.php?id=100063835374241": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/abayateldar": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/profile.php?id=61583179081423": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/RIQQASTOR": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/johrh_com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/darlena.fashion": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/akooncouture": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/madawialissa": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/alsudairinouf": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/splashfashions": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/taste_abaya": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/zari_abaya_": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/hikaya2025": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/cobra_abaya": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/nayomi": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/AracClothings": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/ConcreteEgypt": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/defacto.egypt": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/townteam": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/mobaco_cottons": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/tiehouse": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/VanDutti.wear": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/rocket.formen": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/redtagfashion": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/centrepointme": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/lomarthobe": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://sayyar.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/alshiaka": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://daffah.sa": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/ikaf_co": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/tobyhatemalakeel": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://mihyar.com": {
+    "state": "offer",
+    "match": "تنزيلات",
+    "date": "2027-01-01"
+  },
+  "https://princethobe.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/elsherifspor": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.facebook.com/FitnessTimeSA": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/adidasmena": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/FootLockerMiddleEast": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/newfashionstyle1": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://ranash-eg.com": {
+    "state": "offer",
+    "match": "Sale",
+    "date": "2027-01-01"
+  },
+  "https://dera-shop.vercel.app": {
+    "state": "none",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/Qmarfashion2024": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://theladyfashion.com": {
+    "state": "offer",
+    "match": "تخفيضات",
+    "date": "2027-01-01"
+  },
+  "https://sa.aldakheeloud.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://saudi.ibraqperfumes.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://oudelite.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://daralamirat.com.sa/ar": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://alkhurajji.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://facebook.com/profile.php?id=100091521824933": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://laverne.com/ar": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://nextdirect.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://podium.algarawigroup.com": {
+    "state": "offer",
+    "match": "خصم يصل إلى 50%",
+    "date": "2027-01-01"
+  },
+  "https://www.maxfashion.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://www.namshi.com": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://nilekingscotton.com": {
+    "state": "none",
+    "date": "2027-01-01"
+  },
+  "https://dalydress.com": {
+    "state": "offer",
+    "match": "Sale",
+    "date": "2027-01-01"
+  },
+  "https://www.instagram.com/aldaham_watches": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://cardial.sa": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://iwc.com/sa-ar/specials/swiss-luxury-watches": {
+    "state": "failed",
+    "date": "2027-01-01"
+  },
+  "https://aldoshoes.com/sa/en_SA": {
+    "state": "offer",
+    "match": "Sale",
     "date": "2027-01-01"
   }
 }
