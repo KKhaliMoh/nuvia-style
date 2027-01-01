@@ -2,10 +2,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nuvia Style | دليل المتاجر</title>
 <meta name="description" content="دليل متاجر الأزياء والعناية والإكسسوارات والرياضة في مصر والسعودية">
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#24082f;--panel:#35104a;--gold:#e2bd68;--text:#f8f0fa;--muted:#c8b2d0;--rose:#b23a6b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Alexandria,Tahoma,sans-serif;line-height:1.7}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Tajawal,Tahoma,sans-serif;line-height:1.7}
 .wrap{max-width:900px;margin:auto;padding:24px 16px}
 header{text-align:center}header b{display:block;font-size:2.6rem;color:var(--gold);letter-spacing:.08em}
 nav,.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}
@@ -18,7 +18,7 @@ input{flex:1;min-width:200px}
 .badge{display:inline-block;background:var(--rose);padding:2px 10px;border-radius:4px;font-size:.85rem}
 .go{color:var(--bg);background:var(--gold);padding:8px 20px;border-radius:8px;text-decoration:none;font-weight:600}
 :focus-visible{outline:3px solid #fff;outline-offset:2px}
-.ad{display:none}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
+.ad{display:none}.country{color:var(--gold);border-bottom:2px solid var(--gold);margin:32px 0 0}.logo{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:8px}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
 </style></head><body><div class="wrap">
 <header><b>NUVIA STYLE</b>كل ما يليق بكِ وبكَ</header>
 <nav id="cats"></nav>
@@ -42,11 +42,14 @@ function offer(s){
 function render(){
  const q=$("q").value.trim().toLowerCase(),c=$("country").value,only=$("only").getAttribute("aria-pressed")==="true";
  const rows=stores.filter(s=>(!cat||s.category===cat)&&(!c||s.country===c)&&s.name.toLowerCase().includes(q)&&(!only||offer(s).on));
- $("list").replaceChildren(...rows.map(s=>{
+ const order=["السعودية","مصر"],rank=x=>{const i=order.indexOf(x.country);return i<0?order.length:i};
+ rows.sort((a,b)=>rank(a)-rank(b));let last;
+ $("list").replaceChildren(...rows.flatMap(s=>{
   const o=offer(s),d=el("article","store"),i=el("div","info"),a=el("a","go","زيارة المتجر");
   i.append(el("h2","",s.name),el("small","",s.category+" | "+s.country),el("span",o.on?"badge":"",o.text));
   if(o.date)i.append(el("small","","آخر فحص: "+o.date));
-  if(/^https:\/\//.test(s.url))a.href=s.url;a.target="_blank";a.rel="noopener";d.append(i,a);return d}));
+  if(/^https:\/\//.test(s.url))a.href=s.url;a.target="_blank";a.rel="noopener";if(/^https:\/\//.test(s.logo||"")){const m=el("img","logo");m.src=s.logo;m.alt="";m.loading="lazy";m.onerror=()=>m.remove();d.append(m)}
+  d.append(i,a);if(s.country===last)return[d];last=s.country;return[el("h2","country",s.country),d]}));
  if(!rows.length)$("list").textContent="لا توجد متاجر مطابقة. غيّر القسم أو الفلتر.";
 }
 function cats(){
