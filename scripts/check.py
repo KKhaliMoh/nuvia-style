@@ -52,7 +52,8 @@ def sync_from_sheet():
         expiry = v.get("انتهاء العرض", "")
         if expiry:
             try:
-                expiry = datetime.date.fromisoformat(expiry).isoformat()
+                expiry = (datetime.datetime.strptime(expiry, "%d/%m/%Y").date() if "/" in expiry
+                          else datetime.date.fromisoformat(expiry)).isoformat()
             except ValueError:
                 print("Bad date, offer hidden:", v["الاسم"], expiry)
                 v["العرض اليدوي"], expiry = "", ""
