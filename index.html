@@ -1,0 +1,62 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nuvia Style | دليل المتاجر</title>
+<meta name="description" content="دليل متاجر الأزياء والعناية والإكسسوارات والرياضة في مصر والسعودية">
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#24082f;--panel:#35104a;--gold:#e2bd68;--text:#f8f0fa;--muted:#c8b2d0;--rose:#b23a6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Alexandria,Tahoma,sans-serif;line-height:1.7}
+.wrap{max-width:900px;margin:auto;padding:24px 16px}
+header{text-align:center}header b{display:block;font-size:2.6rem;color:var(--gold);letter-spacing:.08em}
+nav,.filters{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0}
+button,input,select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--gold);padding:8px 14px;border-radius:8px}
+nav button{border-radius:40px 40px 8px 8px;padding-top:16px}
+button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
+input{flex:1;min-width:200px}
+.store{display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;border-bottom:1px solid #6b3f7a;padding:16px 0}
+.store h2{margin:0;font-size:1.1rem}.info{flex:1;min-width:220px}.info small{color:var(--muted);display:block}
+.badge{display:inline-block;background:var(--rose);padding:2px 10px;border-radius:4px;font-size:.85rem}
+.go{color:var(--bg);background:var(--gold);padding:8px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ad{display:none}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
+</style></head><body><div class="wrap">
+<header><b>NUVIA STYLE</b>كل ما يليق بكِ وبكَ</header>
+<nav id="cats"></nav>
+<div class="filters"><input id="q" type="search" placeholder="ابحث باسم المتجر" aria-label="بحث">
+<select id="country" aria-label="الدولة"><option value="">مصر والسعودية</option><option>مصر</option><option>السعودية</option></select>
+<button id="only" aria-pressed="false">العروض فقط</button></div>
+<div class="ad">مساحة إعلانية</div>
+<main id="list">جارٍ التحميل…</main>
+<footer>حالة العرض تُرصد آلياً وقد لا تكون دقيقة. تأكد من العرض في المتجر قبل الشراء.</footer></div>
+<script>
+const $=id=>document.getElementById(id);let stores=[],status={},cat="";
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
+const today=new Date().toLocaleDateString("en-CA");
+function offer(s){
+ if(s.manual_offer&&(!s.offer_expiry||s.offer_expiry>=today))return{text:s.manual_offer,on:true};
+ const r=status[s.url];if(!r)return{text:"لم يُفحص بعد"};
+ if(r.state==="offer")return{text:"عرض محتمل: "+r.match,on:true,date:r.date};
+ return{text:r.state==="none"?"لم يُرصد عرض":"تعذر الفحص الآلي",date:r.date};
+}
+function render(){
+ const q=$("q").value.trim().toLowerCase(),c=$("country").value,only=$("only").getAttribute("aria-pressed")==="true";
+ const rows=stores.filter(s=>(!cat||s.category===cat)&&(!c||s.country===c)&&s.name.toLowerCase().includes(q)&&(!only||offer(s).on));
+ $("list").replaceChildren(...rows.map(s=>{
+  const o=offer(s),d=el("article","store"),i=el("div","info"),a=el("a","go","زيارة المتجر");
+  i.append(el("h2","",s.name),el("small","",s.category+" | "+s.country),el("span",o.on?"badge":"",o.text));
+  if(o.date)i.append(el("small","","آخر فحص: "+o.date));
+  if(/^https:\/\//.test(s.url))a.href=s.url;a.target="_blank";a.rel="noopener";d.append(i,a);return d}));
+ if(!rows.length)$("list").textContent="لا توجد متاجر مطابقة. غيّر القسم أو الفلتر.";
+}
+function cats(){
+ const names=["",...new Set(stores.map(s=>s.category))];
+ $("cats").replaceChildren(...names.map(n=>{const b=el("button","",n||"الكل");b.setAttribute("aria-pressed",n===cat);
+  b.onclick=()=>{cat=n;location.hash=n;cats();render()};return b}));
+}
+const get=f=>fetch(f,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()});
+Promise.all([get("stores.json"),get("status.json").catch(()=>({}))]).then(([a,b])=>{
+ stores=a;status=b;cat=decodeURIComponent(location.hash.slice(1));cats();render();
+}).catch(()=>$("list").textContent="تعذر تحميل المتاجر. افتح الموقع عبر الاستضافة، وتأكد من صحة stores.json.");
+$("q").oninput=$("country").onchange=render;
+$("only").onclick=e=>{e.target.setAttribute("aria-pressed",e.target.getAttribute("aria-pressed")!=="true");render()};
+</script></body></html>

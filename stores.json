@@ -1,0 +1,42 @@
+[
+  {
+    "name": "متجر تجريبي 1",
+    "category": "أزياء رجالية",
+    "country": "مصر",
+    "url": "https://example.com/store1",
+    "manual_offer": "",
+    "offer_expiry": ""
+  },
+  {
+    "name": "متجر تجريبي 2",
+    "category": "أزياء نسائية",
+    "country": "السعودية",
+    "url": "https://example.com/store2",
+    "manual_offer": "",
+    "offer_expiry": ""
+  },
+  {
+    "name": "متجر تجريبي 3",
+    "category": "التجميل والعناية",
+    "country": "مصر",
+    "url": "https://example.com/store3",
+    "manual_offer": "",
+    "offer_expiry": ""
+  },
+  {
+    "name": "متجر تجريبي 4",
+    "category": "الإكسسوارات",
+    "country": "السعودية",
+    "url": "https://example.com/store4",
+    "manual_offer": "",
+    "offer_expiry": ""
+  },
+  {
+    "name": "متجر تجريبي 5",
+    "category": "أدوات الرياضة",
+    "country": "مصر",
+    "url": "https://example.com/store5",
+    "manual_offer": "",
+    "offer_expiry": ""
+  }
+]
