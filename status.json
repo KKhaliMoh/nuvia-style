@@ -86,8 +86,7 @@
     "date": "2027-01-02"
   },
   "https://lordsuits.com/": {
-    "state": "offer",
-    "match": "10% off",
+    "state": "failed",
     "date": "2027-01-02"
   },
   "https://www.maxfashion.com/eg/ar/department/men": {
@@ -358,7 +357,7 @@
     "date": "2027-01-02"
   },
   "https://quorosfashion.com/about/": {
-    "state": "none",
+    "state": "failed",
     "date": "2027-01-02"
   },
   "https://www.facebook.com/profile.php?id=61567824688665": {
@@ -403,11 +402,15 @@
     "state": "none",
     "date": "2027-01-02"
   },
+  "https://www.adidas.sa/en/women": {
+    "state": "failed",
+    "date": "2027-01-02"
+  },
   "https://www.instagram.com/akooncouture": {
     "state": "failed",
     "date": "2027-01-02"
   },
-  "https://www.centrepointstores.com/sa/en/c/men-dash": {
+  "https://www.centrepointstores.com/sa/en/department/women": {
     "state": "failed",
     "date": "2027-01-02"
   },
@@ -847,7 +850,7 @@
     "date": "2027-01-02"
   },
   "https://www.smattarco.com/": {
-    "state": "none",
+    "state": "failed",
     "date": "2027-01-02"
   },
   "https://www.instagram.com/saggaf_optics": {
