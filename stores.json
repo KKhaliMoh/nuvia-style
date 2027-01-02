@@ -421,7 +421,7 @@
   },
   {
     "name": "Daffah الدفة",
-    "category": "الملابس الرجالية (أحذية)",
+    "category": "الملابس الرجالية (أثواب-غتر-مشالح)",
     "country": "السعودية",
     "url": "https://daffah.sa",
     "manual_offer": "",
@@ -651,7 +651,7 @@
   },
   {
     "name": "Abayat Eldar عبايات الدار",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "مصر",
     "url": "https://facebook.com/abayateldar",
     "manual_offer": "",
@@ -661,7 +661,7 @@
   },
   {
     "name": "Activ Egypt أكتيف",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://activ.eg/",
     "manual_offer": "",
@@ -921,7 +921,7 @@
   },
   {
     "name": "Quoros Fashion",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://quorosfashion.com/about/",
     "manual_offer": "",
@@ -941,7 +941,7 @@
   },
   {
     "name": "Ranash Collection",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://ranash-eg.com",
     "manual_offer": "",
@@ -971,7 +971,7 @@
   },
   {
     "name": "S.DMT",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://www.facebook.com/S.DMTFASHION/posts/pfbid08y8wHVRyKixU1TAjJoDemgiFAnNxKTso9N9uDXPkrcExA7nzMygrxGcbmjMx8Yufl",
     "manual_offer": "",
@@ -991,7 +991,7 @@
   },
   {
     "name": "The Lady",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://theladyfashion.com",
     "manual_offer": "",
@@ -1001,7 +1001,7 @@
   },
   {
     "name": "Yazan Store يزن استور",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "مصر",
     "url": "https://www.facebook.com/profile.php?id=100080665772956",
     "manual_offer": "",
@@ -1011,7 +1011,7 @@
   },
   {
     "name": "أتيليه هدى HODA",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "مصر",
     "url": "https://www.fashyas.com/EG/Cairo/536582986469916/%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D9%87-%D9%87%D8%AF%D9%89",
     "manual_offer": "",
@@ -1021,7 +1021,7 @@
   },
   {
     "name": "السمرا ELSamraStore",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "مصر",
     "url": "https://www.fashyas.com/EG/Tanta/102038258032993/%D8%A7%D9%84%D8%B3%D9%85%D8%B1%D8%A7-Hijab-wear",
     "manual_offer": "",
@@ -1211,9 +1211,19 @@
   },
   {
     "name": "Nouf AlSudairi نوف السديري",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "السعودية",
     "url": "https://www.instagram.com/alsudairinouf",
+    "manual_offer": "",
+    "offer_expiry": "",
+    "logo": "",
+    "alias": ""
+  },
+  {
+    "name": "Prado برادو",
+    "category": "الملابس النسائية",
+    "country": "السعودية",
+    "url": "https://www.facebook.com/profile.php?id=100067494768384",
     "manual_offer": "",
     "offer_expiry": "",
     "logo": "",
@@ -1231,7 +1241,7 @@
   },
   {
     "name": "RIVERS WORLD ريفرز ورلد",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "السعودية",
     "url": "https://riversworld.net/",
     "manual_offer": "عرض 2+1 مجانا والشحن حسب الاحكام",
@@ -1261,7 +1271,7 @@
   },
   {
     "name": "Styli ستايلي",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "السعودية",
     "url": "https://stylishop.com/sa/en/product-styli-plus-size-short-sleeves-a-line-midi-dress-7012022013",
     "manual_offer": "",
@@ -1281,7 +1291,7 @@
   },
   {
     "name": "Taste Abaya",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "السعودية",
     "url": "https://www.instagram.com/taste_abaya",
     "manual_offer": "",
@@ -1291,7 +1301,7 @@
   },
   {
     "name": "Tiffany Saudi تيفاني السعودية",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "السعودية",
     "url": "https://tiffanysa.com/ar/-/page-1397917455",
     "manual_offer": "",
@@ -1301,7 +1311,7 @@
   },
   {
     "name": "Zari Abaya",
-    "category": "الملابس النسائية",
+    "category": "الملابس النسائية (عبايات)",
     "country": "السعودية",
     "url": "https://www.instagram.com/zari_abaya_",
     "manual_offer": "",
@@ -1341,7 +1351,7 @@
   },
   {
     "name": "Dorada Store",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "مصر",
     "url": "https://www.instagram.com/dorada.eg",
     "manual_offer": "",
@@ -1371,7 +1381,7 @@
   },
   {
     "name": "Feel22 Egypt",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "مصر",
     "url": "https://www.instagram.com/feel22egypt",
     "manual_offer": "",
@@ -1411,7 +1421,7 @@
   },
   {
     "name": "lo la Beauty",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "مصر",
     "url": "https://www.instagram.com/lo.labeauty",
     "manual_offer": "",
@@ -1421,7 +1431,7 @@
   },
   {
     "name": "Mazaya Stores",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "مصر",
     "url": "https://www.facebook.com/mazayastores",
     "manual_offer": "",
@@ -1531,7 +1541,7 @@
   },
   {
     "name": "Avnzor أفنزور",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://avnzor.com/ar/pages/stores",
     "manual_offer": "",
@@ -1561,7 +1571,7 @@
   },
   {
     "name": "Boots KSA بوتس",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://sa.boots.com/en/buy-boots-vitamin-c-hyaluronic-acid-serum-30ml",
     "manual_offer": "",
@@ -1571,7 +1581,7 @@
   },
   {
     "name": "Dar Alamirat دار الأميرات",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://daralamirat.com.sa/ar",
     "manual_offer": "",
@@ -1621,7 +1631,7 @@
   },
   {
     "name": "Kotiva كوتيفا",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://shop.kotiva.store/triple-action-whitening-day-cream/p318379364",
     "manual_offer": "",
@@ -1631,7 +1641,7 @@
   },
   {
     "name": "L'OCCITANE Saudi لوكسيتان",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://sa.loccitane.com/en/homepage",
     "manual_offer": "",
@@ -1641,7 +1651,7 @@
   },
   {
     "name": "Laverne.ksa لافيرن",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (عطور)",
     "country": "السعودية",
     "url": "https://laverne.com/ar",
     "manual_offer": "",
@@ -1691,7 +1701,7 @@
   },
   {
     "name": "Nice One نايس ون",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (مستحضرات وتجميل)",
     "country": "السعودية",
     "url": "https://www.instagram.com/niceonesa",
     "manual_offer": "",
@@ -1701,7 +1711,7 @@
   },
   {
     "name": "Osma أوسما",
-    "category": "العناية الشخصية",
+    "category": "العناية الشخصية (عطور)",
     "country": "السعودية",
     "url": "https://sa.osmaperfumes.com/ar",
     "manual_offer": "",
@@ -1921,7 +1931,7 @@
   },
   {
     "name": "Accessorize",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (متنوعة)",
     "country": "مصر",
     "url": "https://www.instagram.com/accessorizemiddleeast",
     "manual_offer": "",
@@ -1941,7 +1951,7 @@
   },
   {
     "name": "Baraka Optics",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://www.instagram.com/baraka.optics",
     "manual_offer": "",
@@ -1991,7 +2001,7 @@
   },
   {
     "name": "Mansi Eyewear",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://www.facebook.com/Mansieyewear",
     "manual_offer": "",
@@ -2001,7 +2011,7 @@
   },
   {
     "name": "MAPE Brands",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (متنوعة)",
     "country": "مصر",
     "url": "https://mape.store",
     "manual_offer": "",
@@ -2011,7 +2021,7 @@
   },
   {
     "name": "Miss L' by L'azurde",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "مصر",
     "url": "https://missl.com/en-eg/gold/shop-all",
     "manual_offer": "",
@@ -2021,7 +2031,7 @@
   },
   {
     "name": "Mounir Nassif",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://www.instagram.com/mounirnassif.optics",
     "manual_offer": "",
@@ -2041,7 +2051,7 @@
   },
   {
     "name": "Ray-Ban ريبان",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://safeir.com/collections/ray-ban",
     "manual_offer": "",
@@ -2061,7 +2071,7 @@
   },
   {
     "name": "Silhouette",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://www.facebook.com/silhouett.egypt",
     "manual_offer": "",
@@ -2071,7 +2081,7 @@
   },
   {
     "name": "Swarovski",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "مصر",
     "url": "https://eg.swarovski.com.kw/",
     "manual_offer": "",
@@ -2081,7 +2091,7 @@
   },
   {
     "name": "Accessorize",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (متنوعة)",
     "country": "السعودية",
     "url": "https://www.instagram.com/accessorizemiddleeast",
     "manual_offer": "",
@@ -2091,7 +2101,7 @@
   },
   {
     "name": "Adst Alroya عدسة الرؤيا",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "السعودية",
     "url": "https://www.instagram.com/vugen_1",
     "manual_offer": "",
@@ -2121,7 +2131,7 @@
   },
   {
     "name": "Barakat Optical",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (نظارات)",
     "country": "السعودية",
     "url": "https://www.instagram.com/barakatopticalsa",
     "manual_offer": "",
@@ -2131,7 +2141,7 @@
   },
   {
     "name": "Cardial كارديال",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://cardial.sa",
     "manual_offer": "",
@@ -2141,7 +2151,7 @@
   },
   {
     "name": "Damas داماس",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://www.facebook.com/DamasJewellery",
     "manual_offer": "",
@@ -2160,7 +2170,7 @@
     "alias": ""
   },
   {
-    "name": "Fitaihi فيتيحي",
+    "name": "Fitaihi فتيحي",
     "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://www.fitaihi.com.sa",
@@ -2171,7 +2181,7 @@
   },
   {
     "name": "IWC",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://iwc.com/sa-ar/specials/swiss-luxury-watches",
     "manual_offer": "",
@@ -2181,7 +2191,7 @@
   },
   {
     "name": "Knoz Gold كنوز جولد",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://www.facebook.com/anwar.khaled.315865",
     "manual_offer": "",
@@ -2281,7 +2291,7 @@
   },
   {
     "name": "Reefi ريفي",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (المنزل)",
     "country": "السعودية",
     "url": "https://reefi.me/en/products/Modern-Off-White-Towel",
     "manual_offer": "",
@@ -2311,7 +2321,7 @@
   },
   {
     "name": "Saudi Jawahir السعودية جواهر (Saudijawahirco)",
-    "category": "الإكسسوارات",
+    "category": "الملابس النسائية (متنوعة)",
     "country": "السعودية",
     "url": "https://www.jawahir.sa/pages/about",
     "manual_offer": "",
@@ -2321,7 +2331,7 @@
   },
   {
     "name": "Swarovski",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://www.swarovski.sa/gifts-precious",
     "manual_offer": "",
@@ -2331,7 +2341,7 @@
   },
   {
     "name": "Tiffany & Co.",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://www.tiffany.sa/en-sa/",
     "manual_offer": "",
@@ -2371,19 +2381,9 @@
   },
   {
     "name": "مجوهرات حسن عبدالله الاربش",
-    "category": "الإكسسوارات",
+    "category": "الإكسسوارات (ساعات ومجوهرات)",
     "country": "السعودية",
     "url": "https://hgj.sa/",
-    "manual_offer": "",
-    "offer_expiry": "",
-    "logo": "",
-    "alias": ""
-  },
-  {
-    "name": "يزن ستور Yazan Store",
-    "category": "الملابس النسائية (عبايات)",
-    "country": "مصر",
-    "url": "https://www.facebook.com/profile.php?id=100080665772956",
     "manual_offer": "",
     "offer_expiry": "",
     "logo": "",
@@ -2414,6 +2414,16 @@
     "category": "الملابس الرجالية (أحذية)",
     "country": "مصر",
     "url": "https://www.facebook.com/bluebrandeg",
+    "manual_offer": "",
+    "offer_expiry": "",
+    "logo": "",
+    "alias": ""
+  },
+  {
+    "name": "رونزي ستور",
+    "category": "الملابس النسائية (عبايات)",
+    "country": "مصر",
+    "url": "https://www.facebook.com/profile.php?id=100065230401531",
     "manual_offer": "",
     "offer_expiry": "",
     "logo": "",

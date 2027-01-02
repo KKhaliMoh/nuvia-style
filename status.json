@@ -1,7 +1,6 @@
 {
   "https://activ.eg/": {
-    "state": "offer",
-    "match": "sale",
+    "state": "none",
     "date": "2027-01-02"
   },
   "https://www.facebook.com/AracClothings": {
@@ -445,6 +444,10 @@
     "date": "2027-01-02"
   },
   "https://www.instagram.com/alsudairinouf": {
+    "state": "failed",
+    "date": "2027-01-02"
+  },
+  "https://www.facebook.com/profile.php?id=100067494768384": {
     "state": "failed",
     "date": "2027-01-02"
   },
@@ -902,6 +905,10 @@
     "date": "2027-01-02"
   },
   "https://www.facebook.com/bluebrandeg": {
+    "state": "failed",
+    "date": "2027-01-02"
+  },
+  "https://www.facebook.com/profile.php?id=100065230401531": {
     "state": "failed",
     "date": "2027-01-02"
   }
