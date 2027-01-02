@@ -887,5 +887,9 @@
   "https://hgj.sa/": {
     "state": "failed",
     "date": "2027-01-02"
+  },
+  "https://www.facebook.com/profile.php?id=100080665772956": {
+    "state": "failed",
+    "date": "2027-01-02"
   }
 }
