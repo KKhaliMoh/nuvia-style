@@ -86,7 +86,8 @@
     "date": "2027-01-02"
   },
   "https://lordsuits.com/": {
-    "state": "failed",
+    "state": "offer",
+    "match": "10% off",
     "date": "2027-01-02"
   },
   "https://www.maxfashion.com/eg/ar/department/men": {
@@ -357,7 +358,7 @@
     "date": "2027-01-02"
   },
   "https://quorosfashion.com/about/": {
-    "state": "failed",
+    "state": "none",
     "date": "2027-01-02"
   },
   "https://www.facebook.com/profile.php?id=61567824688665": {
@@ -442,7 +443,7 @@
     "state": "failed",
     "date": "2027-01-02"
   },
-  "https://sa.redtagfashion.com/collections/deptn-new-in-mens-collections": {
+  "https://sa.redtagfashion.com/en/pages/women": {
     "state": "failed",
     "date": "2027-01-02"
   },
@@ -850,7 +851,7 @@
     "date": "2027-01-02"
   },
   "https://www.smattarco.com/": {
-    "state": "failed",
+    "state": "none",
     "date": "2027-01-02"
   },
   "https://www.instagram.com/saggaf_optics": {
