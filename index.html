@@ -2,6 +2,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Nuvia Style | دليل المتاجر</title>
 <meta name="description" content="دليل متاجر الأزياء والعناية والإكسسوارات والرياضة في مصر والسعودية">
+<meta property="og:image" content="https://nuvia-style.nuviastyle-eg.workers.dev/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://nuvia-style.nuviastyle-eg.workers.dev/">
+<meta property="og:type" content="website">
 <meta property="og:title" content="عروض ودليل متاجر Nuvia Style">
 <meta property="og:description" content="متاجر وعروض مختارة في السعودية ومصر">
 <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700;800&display=swap" rel="stylesheet">
@@ -15,15 +19,19 @@ button,input,select{font:inherit;color:var(--text);background:var(--panel);borde
 nav button{border-radius:40px 40px 8px 8px;padding-top:16px}
 button[aria-pressed=true]{background:var(--gold);color:var(--bg)}
 input{flex:1;min-width:200px}
-#list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
-.store{display:flex;gap:12px;align-items:flex-start;background:var(--panel);color:var(--text);text-decoration:none;border:1px solid #6b3f7a;border-top:4px solid var(--gold);border-radius:28px 28px 10px 10px;padding:20px 16px;box-shadow:0 8px 20px #0006;transition:transform .15s,border-color .15s}
-.store:hover{transform:translateY(-4px);border-color:var(--gold)}
-.store h2{margin:0;font-size:1.15rem}.info{flex:1;min-width:0}.info small{color:var(--muted);display:block}
-.badge{display:inline-block;background:var(--rose);padding:2px 10px;border-radius:4px;font-size:.85rem}
-.country{grid-column:1/-1}
+#list{display:flex;flex-direction:column;gap:14px}
+.store{display:flex;gap:14px;align-items:center;background:linear-gradient(110deg,var(--c),#101c3d);color:#fff;text-decoration:none;border:1px solid #ffffff26;border-radius:22px;padding:14px 16px;transition:transform .15s,border-color .15s}
+.store:hover{transform:translateY(-3px);border-color:var(--gold)}
+.num{flex:none;width:44px;height:44px;border-radius:50%;background:#0a1430cc;display:grid;place-items:center;font-weight:800}
+.pic{flex:none;width:64px;height:64px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;font-size:1.8rem;overflow:hidden;background:#0a143080}
+.pic img{width:100%;height:100%;object-fit:contain;background:#fff}
+.info{flex:1;min-width:0;overflow-wrap:anywhere}.info h2{margin:0;font-size:1.15rem;line-height:1.5}.info h2 span{color:var(--gold);font-size:1rem}.info small{color:#c9d3ee;display:block}
+.badge{display:inline-block;background:var(--gold);color:#17120a;padding:0 14px;border-radius:99px;font-size:.85rem;font-weight:700;margin-inline-end:8px}
+.arrow{color:#c9d3ee;font-size:1.3rem}
+.country{color:var(--gold);border-bottom:2px solid var(--gold);margin:24px 0 0}
 @media(prefers-reduced-motion:reduce){.store{transition:none}}
 :focus-visible{outline:3px solid #fff;outline-offset:2px}
-.ad{display:none}.country{color:var(--gold);border-bottom:2px solid var(--gold);margin:32px 0 0}.logo{width:56px;height:56px;object-fit:contain;background:#fff;border-radius:8px}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
+.ad{display:none}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-4ERS0RYNF7"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4ERS0RYNF7");</script>
 </head><body><div class="wrap">
@@ -39,6 +47,7 @@ input{flex:1;min-width:200px}
 const $=id=>document.getElementById(id);let stores=[],status={},cat="";
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e};
 const today=new Date().toLocaleDateString("en-CA");
+const LOOK=[["الرجالية","👔","#1d46c4"],["النسائية","👗","#1f6b52"],["العناية","🧴","#8a2f63"],["الإكسسوارات","⌚","#7a5a16"],["الرياضة","🏋️","#a0431f"],["الأسرة","👨‍👩‍👧","#146a7a"]];
 function offer(s){
  if(s.manual_offer&&(!s.offer_expiry||s.offer_expiry>=today))return{text:s.manual_offer,on:true};
  if(/(facebook|instagram)\.com/.test(s.url))return{text:"تابع العروض على صفحة المتجر"};
@@ -50,13 +59,21 @@ function render(){
  const q=$("q").value.trim().toLowerCase(),c=$("country").value,only=$("only").getAttribute("aria-pressed")==="true";
  const rows=stores.filter(s=>(!cat||s.category===cat)&&(!c||s.country===c)&&s.name.toLowerCase().includes(q)&&(!only||offer(s).on));
  const order=["السعودية","مصر"],rank=x=>{const i=order.indexOf(x.country);return i<0?order.length:i};
- rows.sort((a,b)=>rank(a)-rank(b));let last;
+ rows.sort((a,b)=>rank(a)-rank(b));let last,num=0;
  $("list").replaceChildren(...rows.flatMap(s=>{
-  const o=offer(s),d=el("a","store"),i=el("div","info");
-  i.append(el("h2","",s.name),el("small","",s.category+" | "+s.country),el("span",o.on?"badge":"",o.text));
-  if(o.date)i.append(el("small","","آخر فحص: "+o.date));
-  if(/^https:\/\//.test(s.url))d.href=s.url;d.target="_blank";d.rel="noopener";d.onclick=d.onauxclick=()=>gtag("event","store_click",{store_name:s.name,store_category:s.category,store_country:s.country});if(/^https:\/\//.test(s.logo||"")){const m=el("img","logo");m.src=s.logo;m.alt="";m.loading="lazy";m.onerror=()=>m.remove();d.append(m)}
-  d.append(i);if(s.country===last)return[d];last=s.country;return[el("h2","country",s.country),d]}));
+  const o=offer(s),first=s.country!==last;last=s.country;num=first?1:num+1;
+  const d=el("a","store"),i=el("div","info"),pic=el("div","pic"),h=el("h2","",s.name+" "),m=el("small");
+  const look=LOOK.find(x=>s.category.includes(x[0]))||["","🛍️","#3b2a63"];d.style.setProperty("--c",look[2]);
+  pic.textContent=look[1];
+  if(/^https:\/\//.test(s.logo||"")){const g=el("img");g.src=s.logo;g.alt="";g.onerror=()=>pic.textContent=look[1];pic.replaceChildren(g)}
+  h.append(el("span","","– "+s.category));
+  const site=/instagram\.com/.test(s.url)?"إنستغرام":/facebook\.com/.test(s.url)?"فيسبوك":"الموقع الرسمي";
+  if(o.on)m.append(el("span","badge","عرض خاص"),o.text);
+  i.append(h,el("small","",site+" · زيارة المتجر"),m);
+  if(/^https:\/\//.test(s.url))d.href=s.url;d.target="_blank";d.rel="noopener";
+  d.onclick=d.onauxclick=()=>gtag("event","store_click",{store_name:s.name,store_category:s.category,store_country:s.country});
+  d.append(el("span","num",num),pic,i,el("span","arrow","↖"));
+  return first?[el("h2","country",s.country),d]:[d]}));
  if(!rows.length)$("list").textContent="لا توجد متاجر مطابقة. غيّر القسم أو الفلتر.";
 }
 function cats(){
