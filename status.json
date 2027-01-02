@@ -208,7 +208,7 @@
   },
   "https://mihyar.com": {
     "state": "offer",
-    "match": "تنزيلات",
+    "match": "أسعار مخفضة",
     "date": "2027-01-02"
   },
   "https://www.namshi.com/saudi-en/buy-redtag-men-black-hooded-puffer-jacket/Z22B27F919B275602835EZ/p/": {
@@ -851,7 +851,7 @@
     "date": "2027-01-02"
   },
   "https://www.smattarco.com/": {
-    "state": "failed",
+    "state": "none",
     "date": "2027-01-02"
   },
   "https://www.instagram.com/saggaf_optics": {
