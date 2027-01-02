@@ -44,7 +44,7 @@ def sync_from_sheet():
     found = []
     for row in rows:
         v = {k: (x or "").strip() for k, x in row.items() if k}
-        state = v.get("الحالة", "")
+        state = v.get("الحالة", "") or v.get("الحالة / السبب", "")
         if not v["الاسم"] or not v["الرابط"].startswith("https://"):
             continue
         if state.startswith(("مستبعد", "مؤجل", "مخفي")) or "الإلكترونيات" in v["القسم"]:
@@ -59,7 +59,7 @@ def sync_from_sheet():
                 v["العرض اليدوي"], expiry = "", ""
         found.append({"name": v["الاسم"], "category": v["القسم"], "country": v["الدولة"],
                       "url": v["الرابط"], "manual_offer": v.get("العرض اليدوي", ""),
-                      "offer_expiry": expiry, "logo": v.get("الشعار", "")})
+                      "offer_expiry": expiry, "logo": v.get("الشعار", ""), "alias": v.get("اسم آخر", "")})
     if not found:
         raise SystemExit("No valid stores in sheet; stores.json was not changed")
     with open("stores.json", "w", encoding="utf-8") as f:
