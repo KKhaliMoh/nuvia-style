@@ -1,6 +1,7 @@
 {
   "https://activ.eg/": {
-    "state": "none",
+    "state": "offer",
+    "match": "sale",
     "date": "2027-01-02"
   },
   "https://www.facebook.com/AracClothings": {
@@ -385,6 +386,10 @@
   "https://theladyfashion.com": {
     "state": "offer",
     "match": "تخفيضات",
+    "date": "2027-01-02"
+  },
+  "https://www.facebook.com/profile.php?id=100080665772956": {
+    "state": "failed",
     "date": "2027-01-02"
   },
   "https://www.fashyas.com/EG/Cairo/536582986469916/%D8%A3%D8%AA%D9%8A%D9%84%D9%8A%D9%87-%D9%87%D8%AF%D9%89": {
@@ -851,7 +856,7 @@
     "date": "2027-01-02"
   },
   "https://www.smattarco.com/": {
-    "state": "none",
+    "state": "failed",
     "date": "2027-01-02"
   },
   "https://www.instagram.com/saggaf_optics": {
@@ -888,11 +893,15 @@
     "state": "failed",
     "date": "2027-01-02"
   },
-  "https://www.facebook.com/profile.php?id=100080665772956": {
+  "https://www.facebook.com/Laser.line.eg": {
     "state": "failed",
     "date": "2027-01-02"
   },
-  "https://www.facebook.com/Laser.line.eg": {
+  "https://www.facebook.com/SCNTSA": {
+    "state": "failed",
+    "date": "2027-01-02"
+  },
+  "https://www.facebook.com/bluebrandeg": {
     "state": "failed",
     "date": "2027-01-02"
   }
