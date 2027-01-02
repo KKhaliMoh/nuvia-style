@@ -34,6 +34,8 @@ input{flex:1;min-width:200px}
 .ad{display:none}footer{color:var(--muted);font-size:.8rem;text-align:center;margin-top:32px}
 .brand{width:260px;max-width:80%;background:#3e1654;border-radius:18px;padding:6px}footer .brand{width:170px}.fb{display:inline-block;background:#1877f2;color:#fff;text-decoration:none;border-radius:99px;padding:6px 22px;margin:10px 0;font-size:1rem;font-weight:700}
 .sub{margin:12px 0 0;font-size:1.05rem;color:var(--text);border-inline-start:4px solid var(--gold);padding-inline-start:10px}
+button.sub{display:flex;gap:12px;align-items:center;width:100%;margin:0;text-align:start;padding:14px 16px;border:1px solid #6b3f7a;border-inline-start:5px solid var(--gold);border-radius:12px;background:var(--panel);font-weight:700;cursor:pointer}
+button.sub span:first-child{flex:1}.count{color:var(--muted);font-size:.85rem}.chev{color:var(--gold)}
 </style><script async src="https://www.googletagmanager.com/gtag/js?id=G-4ERS0RYNF7"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-4ERS0RYNF7");</script>
 </head><body><div class="wrap">
@@ -53,6 +55,13 @@ const LOOK=[["الرجالية","👔","#1d46c4"],["النسائية","👗","#1
 const norm=t=>(t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f\u064b-\u065f\u0670\u0640']/g,"").replace(/ى/g,"ي").replace(/ة/g,"ه").replace(/\s+/g," ").trim();
 const main=c=>c.split("(")[0].trim(),part=c=>(c.split("(")[1]||"").replace(")","").trim();
 const same=t=>norm(t).replace(/[أإآ]/g,"ا");
+const open=new Set();
+function toggle(k,title,n,forced){
+ const b=el("button","sub"),on=forced||open.has(k);
+ b.append(el("span","",title),el("span","count",n+" متجر"),el("span","chev",on?"▲":"▼"));
+ b.setAttribute("aria-expanded",on);b.dataset.k=k;
+ if(!forced)b.onclick=()=>{open.has(k)?open.delete(k):open.add(k);render();[...document.querySelectorAll(".sub")].find(x=>x.dataset.k===k).focus({preventScroll:true})};
+ return b}
 function offer(s){
  if(s.manual_offer&&(!s.offer_expiry||s.offer_expiry>=today))return{text:s.manual_offer,on:true};
  if(/(facebook|instagram)\.com/.test(s.url))return{text:"تابع العروض على صفحة المتجر"};
@@ -65,6 +74,8 @@ function render(){
  const rows=stores.filter(s=>(!cat||main(s.category)===cat)&&(!c||s.country===c)&&words.every(w=>norm([s.name,s.alias,s.category,s.country,s.manual_offer].join(" ")).includes(w))&&(!only||offer(s).on));
  const order=["السعودية","مصر"],rank=x=>{const i=order.indexOf(x.country);return i<0?order.length:i};
  const names=[...new Set(stores.map(s=>main(s.category)))];
+ const forced=!!(words.length||only),gkey=s=>s.country+"|"+main(s.category)+"|"+same(part(s.category)),count={};
+ rows.forEach(s=>count[gkey(s)]=(count[gkey(s)]||0)+1);
  rows.sort((a,b)=>rank(a)-rank(b)||names.indexOf(main(a.category))-names.indexOf(main(b.category))||same(part(a.category)).localeCompare(same(part(b.category)),"ar"));let last,lastSub,num=0;
  $("list").replaceChildren(...rows.flatMap(s=>{
   const o=offer(s),first=s.country!==last;last=s.country;
@@ -81,7 +92,7 @@ function render(){
   if(/^https:\/\//.test(s.url))d.href=s.url;d.target="_blank";d.rel="noopener";
   d.onclick=d.onauxclick=()=>gtag("event","store_click",{store_name:s.name,store_category:s.category,store_country:s.country});
   d.append(el("span","num",num),pic,i,el("span","arrow","↖"));
-  return[...(first?[el("h2","country",s.country)]:[]),...(head?[el("h3","sub",title)]:[]),d]}));
+  return[...(first?[el("h2","country",s.country)]:[]),...(head?[toggle(gkey(s),title,count[gkey(s)],forced)]:[]),...(forced||open.has(gkey(s))?[d]:[])]}));
  if(!rows.length)$("list").textContent="لا توجد متاجر مطابقة. غيّر القسم أو الفلتر.";
 }
 function cats(){
